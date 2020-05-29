@@ -12,9 +12,10 @@ Friday | 14:00 - 23:00 | - | Zulip
 Saturday | 12:00 - 13:00 | Weekly 1:1 | Meet/Zulip
 Sunday | 12:00 - 13:00 | - | Zulip
 
-# About Me
+## About Me
 Hi! I'm a third-year student studying Information Technology from Delhi (India) and specialising in iOS app development in Swift and C++. I love to explore different things and have some experience in commerce and arts disciplines too.  
+
 Also, I'm trying to save our planet Earth (I hope you are too).
 
-# Profile Links
-[GitHub](http://github.com/yugantarjain), [LinkedIn](https://www.linkedin.com/in/yugantar-jain-1a7820158/), [GSoC Blog](https://medium.com/anitab-org-open-source/my-journey-of-getting-into-gsoc20-53be2c65d79a)
+## Profile Links
+[GitHub Profile](http://github.com/yugantarjain), [LinkedIn Profile](https://www.linkedin.com/in/yugantar-jain-1a7820158/), [GSoC Intro Blog](https://medium.com/anitab-org-open-source/my-journey-of-getting-into-gsoc20-53be2c65d79a)
