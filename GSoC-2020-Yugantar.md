@@ -27,17 +27,18 @@ Also, I'm trying to save our planet Earth (I hope you are too).
 * **What have you accomplished this week (list specific items accomplished)?**
 
 1. Attended 3:1
-2. Attended Weekly Team meeting
-3. Attended 1:1 with Anna
-4. Completed Login Screen UI [Merged]
-5. Completed Login Screen backend endpoint consumption [Merged]
-6. Completed Sign Screen UI [Merged]
-7. Completed Signup Screen backend endpoint consumption [Merged]
-8. Completed Members Screen UI [Merged]
-9. Completed Members Screen backend endpoint consumption [Merged]
-10. Completed Members list screen to member page navigation task [Merged]
-11. Published and shared weekly blog
-12. Updated wiki
+2. Attended 1:1 with Ginny
+3. Attended Weekly Team meeting
+4. Attended 1:1 with Anna
+5. Completed Login Screen UI [Merged]
+6. Completed Login Screen backend endpoint consumption [Merged]
+7. Completed Sign Screen UI [Merged]
+8. Completed Signup Screen backend endpoint consumption [Merged]
+9. Completed Members Screen UI [Merged]
+10. Completed Members Screen backend endpoint consumption [Merged]
+11. Completed Members list screen to member page navigation task [Merged]
+12. Published and shared weekly blog
+13. Updated wiki
 
 * **What issues or roadblocks have you encountered this week?**
 
@@ -79,4 +80,4 @@ In time
 
 * **Blog Post for Week 1**
 
-[Coding week 1 blog post](https://medium.com/@yugantarjain/my-first-week-of-gsoc-coding-period-21d4b219ef83?source=friends_link&sk=1b6df0f9c4101c94ebf1f30a391da102)
+[Coding Week 1 Blog Post: SwiftUI, Combine, Code Structure, Conflicts, and Strawberry Moon :)](https://medium.com/@yugantarjain/my-first-week-of-gsoc-coding-period-21d4b219ef83?source=friends_link&sk=1b6df0f9c4101c94ebf1f30a391da102)
