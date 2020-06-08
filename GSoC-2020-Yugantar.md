@@ -80,4 +80,4 @@ In time
 
 * **Blog Post for Week 1**
 
-[Coding Week 1 Blog Post: SwiftUI, Combine, Code Structure, Conflicts, and Strawberry Moon :)](https://medium.com/@yugantarjain/my-first-week-of-gsoc-coding-period-21d4b219ef83?source=friends_link&sk=1b6df0f9c4101c94ebf1f30a391da102)
+[Coding Week 1 Blog Post | SwiftUI, Combine, Code Structure, Conflicts, and Strawberry Moon](https://medium.com/@yugantarjain/my-first-week-of-gsoc-coding-period-21d4b219ef83?source=friends_link&sk=1b6df0f9c4101c94ebf1f30a391da102)
