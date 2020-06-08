@@ -77,5 +77,6 @@ Not yet.
 
 In time
 
-**Blog Post for Week 1**
+* **Blog Post for Week 1**
+
 [Coding week 1 blog post](https://medium.com/@yugantarjain/my-first-week-of-gsoc-coding-period-21d4b219ef83?source=friends_link&sk=1b6df0f9c4101c94ebf1f30a391da102)
