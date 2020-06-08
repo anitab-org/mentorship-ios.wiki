@@ -37,9 +37,9 @@ Also, I'm trying to save our planet Earth (I hope you are too).
 9. Completed Members Screen UI [Merged]
 10. Completed Members Screen backend endpoint consumption [Merged]
 11. Completed Members list screen to member page navigation task [Merged]
-12. Published and shared weekly blog
-13. Updated wiki
-14. Scrum checkins.
+12. Scrum checkins.
+13. Published and shared weekly blog
+14. Updated wiki
 
 * **What issues or roadblocks have you encountered this week?**
 
