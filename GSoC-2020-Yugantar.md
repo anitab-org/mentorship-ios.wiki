@@ -59,7 +59,7 @@ Yes.
 
 Not yet.
 
-What do you plan to accomplish next week?
+* **What do you plan to accomplish next week?**
 
 1. Attended 3:1
 2. Attended Weekly Team meeting
@@ -74,6 +74,7 @@ What do you plan to accomplish next week?
 12. Updated wiki with week 2 report.
 
 * **How does your progress compare to your project schedule?**
+
 In time
 
 **Blog Post for Week 1**
