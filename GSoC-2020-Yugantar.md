@@ -121,8 +121,8 @@ No.
 5. Consume backend endpoint for relation requests and achievements in home screen.
 6. Complete Profile and edit profile page done. (UI + backend)
 7. Add unit and UI tests (icebox)
-8. Publish and share weekly blog for week 2.
-9. Updated wiki with week 2 report.
+8. Publish and share weekly blog for week 3.
+9. Updated wiki with week 3 report.
 
 * **How does your progress compare to your project schedule?**
 
