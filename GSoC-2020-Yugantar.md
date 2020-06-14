@@ -63,9 +63,9 @@ Not yet.
 
 * **What do you plan to accomplish next week?**
 
-1. Attended 3:1
-2. Attended Weekly Team meeting
-3. Attended 1:1 with Anna
+1. Attend 3:1
+2. Attend Weekly Team meeting
+3. Attend 1:1 with Anna
 4. Improve current code.
 5. Improve design.
 6. Fix userdefaults.publisher problem and build proper app flow.
@@ -82,3 +82,52 @@ In time
 * **Blog Post for Week 1**
 
 [Week 1 Blog Post | SwiftUI, Combine, Code Structure, Conflicts, and Strawberry Moon](https://medium.com/@yugantarjain/my-first-week-of-gsoc-coding-period-21d4b219ef83?source=friends_link&sk=1b6df0f9c4101c94ebf1f30a391da102)
+
+### Weekly Status Report for Week 2
+
+* **What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended 3:1
+2. Attended Weekly Team meeting
+3. Attended 1:1 with Anna
+4. Completed Member detail and send request Screen UI [Merged]
+6. Completed send request backend endpoint consumption [Merged]
+7. Submitted PR for Home Screen UI.
+12. Scrum checkins
+13. Published and shared weekly blog
+14. Updated wiki
+
+* **What issues or roadblocks have you encountered this week?**
+
+1. Home screen design
+* **Have they been resolved, and if so, how?**
+
+Yes. 
+1. Discussions in team meeting and on Zulip
+
+* **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+1. No. UI PR submitted.
+* **Is further assistance necessary to resolve existing issues?**
+
+No.
+
+* **What do you plan to accomplish next week?**
+
+1. Attend 3:1
+2. Attend Weekly Team meeting
+3. Attend 1:1 with Anna
+4. Get home screen UI (features relations requests and achievements) PR merged.
+5. Consume backend endpoint for relation requests and achievements in home screen.
+6. Complete Profile and edit profile page done. (UI + backend)
+7. Add unit and UI tests (icebox)
+8. Publish and share weekly blog for week 2.
+9. Updated wiki with week 2 report.
+
+* **How does your progress compare to your project schedule?**
+
+In time
+
+* **Blog Post for Week 2**
+
+[Week 2 Blog Post | GSoC work routine, design process, and timeline flexibility](https://medium.com/@yugantarjain/my-second-week-of-coding-in-gsoc20-8e7af10f0db2?source=friends_link&sk=6f603a35676fe05ec536a4c64a8ba603)
