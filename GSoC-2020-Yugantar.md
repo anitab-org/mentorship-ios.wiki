@@ -131,3 +131,52 @@ In time
 * **Blog Post for Week 2**
 
 [Week 2 Blog Post | GSoC work routine, design process, and timeline flexibility](https://medium.com/@yugantarjain/my-second-week-of-coding-in-gsoc20-8e7af10f0db2?source=friends_link&sk=6f603a35676fe05ec536a4c64a8ba603)
+
+### Weekly Status Report for Week 3
+
+* **What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended 3:1
+2. Attended Weekly Team meeting
+3. Attended 1:1 with Anna
+4. Completed Home Screen UI [Merged]
+5. Completed backend endpoint consumption for Home Screen [Merged]
+6. Completed Profile Summary and Editor UI [Merged]
+7. Completed update profile backend endpoint consumption [Merged]
+8. Completed Settings Screen UI [Merged]
+9. Scrum checkins
+10. Published and shared weekly blog
+11. Updated wiki
+
+* **What issues or roadblocks have you encountered this week?**
+
+-
+
+* **Have they been resolved, and if so, how?**
+
+-
+
+* **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+* **Is further assistance necessary to resolve existing issues?**
+
+No
+* **What do you plan to accomplish next week?**
+
+1. Attend 3:1
+2. Attend Weekly Team meeting
+3. Attend 1:1 with Anna
+4. Complete settings functionaltiy.
+5. Attend WWDC20!! (Learn about the latest advancements and future of Apple technologies)
+6. Publish and share weekly blog for week 3.
+7. Updated wiki with week 3 report.
+
+* **How does your progress compare to your project schedule?**
+
+In time
+
+* **Blog Post for Week 3**
+
+[Week 3 Blog Post | Project Developments, Combine framework, and WWDC20 SSC Winner](https://medium.com/@yugantarjain/my-third-week-of-coding-in-gsoc20-ee789109307f?source=friends_link&sk=ff0319cdcfbd4f707c75ef8481b02a1d)
