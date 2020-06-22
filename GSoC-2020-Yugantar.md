@@ -169,7 +169,7 @@ No
 1. Attend 3:1
 2. Attend Weekly Team meeting
 3. Attend 1:1 with Anna
-4. Complete settings functionaltiy.
+4. Complete settings functionality.
 5. Attend WWDC20!! (Learn about the latest advancements and future of Apple technologies)
 6. Publish and share weekly blog for week 3.
 7. Updated wiki with week 3 report.
