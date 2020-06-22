@@ -150,11 +150,11 @@ In time
 
 * **What issues or roadblocks have you encountered this week?**
 
--
+None
 
 * **Have they been resolved, and if so, how?**
 
--
+N/A
 
 * **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
@@ -163,6 +163,7 @@ No
 * **Is further assistance necessary to resolve existing issues?**
 
 No
+
 * **What do you plan to accomplish next week?**
 
 1. Attend 3:1
