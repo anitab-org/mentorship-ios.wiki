@@ -171,8 +171,8 @@ No
 3. Attend 1:1 with Anna
 4. Complete settings functionality.
 5. Attend WWDC20!! (Learn about the latest advancements and future of Apple technologies)
-6. Publish and share weekly blog for week 3.
-7. Updated wiki with week 3 report.
+6. Publish and share weekly blog for week 4.
+7. Updated wiki with week 4 report.
 
 * **How does your progress compare to your project schedule?**
 
@@ -181,3 +181,50 @@ In time
 * **Blog Post for Week 3**
 
 [Week 3 Blog Post | Project Developments, Combine framework, and WWDC20 SSC Winner](https://medium.com/@yugantarjain/my-third-week-of-coding-in-gsoc20-ee789109307f?source=friends_link&sk=ff0319cdcfbd4f707c75ef8481b02a1d)
+
+### Weekly Status Report for Week 4
+
+* **What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended 3:1
+2. Attended Weekly Team meeting
+3. Attended 1:1 with Anna
+4. Completed Settings About Screen [Merged]
+5. Completed Full Settings Screen [Submitted]
+6. Attended WWDC20
+7. Scrum checkins
+8. Published and shared weekly blog
+9. Updated wiki
+
+* **What issues or roadblocks have you encountered this week?**
+
+None
+
+* **Have they been resolved, and if so, how?**
+
+N/A
+
+* **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+* **Is further assistance necessary to resolve existing issues?**
+
+No
+
+* **What do you plan to accomplish next week?**
+
+1. Attend 3:1
+2. Attend Weekly Team meeting
+3. Attend 1:1 with Anna
+4. Complete Relations screen and functionality.
+5. Publish and share weekly blog for week 5.
+6. Updated wiki with week 5 report.
+
+* **How does your progress compare to your project schedule?**
+
+In time
+
+* **Blog Post for Week 4**
+
+[Week 4 Blog Post | Attending WWDC20, talking to Apple engineers in labs, using latest beta softwares, and bonus content](https://medium.com/dev-genius/dub-dub-week-in-gsoc-9415c67a684d?source=friends_link&sk=b6c9432387c23603ecd55aa122dcf8b3)
