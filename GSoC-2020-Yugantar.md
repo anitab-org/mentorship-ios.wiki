@@ -228,3 +228,46 @@ In time
 * **Blog Post for Week 4**
 
 [Week 4 Blog Post | Attending WWDC20, talking to Apple engineers in labs, using latest beta softwares, and bonus content](https://medium.com/dev-genius/dub-dub-week-in-gsoc-9415c67a684d?source=friends_link&sk=b6c9432387c23603ecd55aa122dcf8b3)
+
+### Weekly Status Report for Week 5
+
+* **What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended 3:1
+2. Attended Weekly Team meeting
+3. Attended 1:1 with Anna
+4. Completed Relation screen UI [Submitted]
+5. Completed Relation screen backend consumption [Submitted]
+6. Scrum checkins
+7. Updated wiki
+
+* **What issues or roadblocks have you encountered this week?**
+
+None
+
+* **Have they been resolved, and if so, how?**
+
+N/A
+
+* **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+* **Is further assistance necessary to resolve existing issues?**
+
+No
+
+* **What do you plan to accomplish next week?**
+
+1. Attend 3:1
+2. Attend Weekly Team meeting
+3. Attend 1:1 with Anna
+4. Work on Forums
+5. Publish and share weekly blog for week 6.
+6. Updated wiki with week 6 report.
+
+* **How does your progress compare to your project schedule?**
+
+In time
+
+* **Blog Post for Week 5**
