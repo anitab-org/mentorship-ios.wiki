@@ -6,6 +6,6 @@
 * [Tech Stack](https://github.com/anitab-org/mentorship-ios/wiki/Tech-Stack)
 * [UI Design](https://github.com/anitab-org/mentorship-ios/wiki/UI-Design)
 * [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit)
-* [App Architecture Documentation](https://docs.google.com/document/d/1HeHzirIhYEBbdWDYKDsElrgSD5U2SjWfmx1ozhuM9T4/edit)
+* [App Architecture](https://docs.google.com/document/d/1HeHzirIhYEBbdWDYKDsElrgSD5U2SjWfmx1ozhuM9T4/edit)
 * [Main Concepts](https://github.com/anitab-org/mentorship-ios/wiki/Main-Base-Concepts)
 * [Mentorship Relation Documentation](https://github.com/anitab-org/mentorship-android/wiki/Mentorship-Relation-Documentation)
