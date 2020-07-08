@@ -9,3 +9,6 @@
 * [App Architecture](https://docs.google.com/document/d/1HeHzirIhYEBbdWDYKDsElrgSD5U2SjWfmx1ozhuM9T4/edit)
 * [Main Concepts](https://github.com/anitab-org/mentorship-ios/wiki/Main-Base-Concepts)
   * [Mentorship Relation](https://github.com/anitab-org/mentorship-android/wiki/Mentorship-Relation-Documentation)
+
+**GSoC Students**
+* [2020 - Yugantar](https://github.com/anitab-org/mentorship-ios/wiki/GSoC-2020-Yugantar)
