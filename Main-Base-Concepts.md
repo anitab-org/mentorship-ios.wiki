@@ -4,4 +4,4 @@ These are the main base concepts of the application:
 
 * **Mentorship Relation:** A mentorship relation represents a relation between a mentor and a mentee, i.e., two users of the system. It has a time limit, i.e., it can only last for a certain period of time agreed upon by both parties. They can have data shared which are viewed only by them. This data includes tasks, meetings, notes from the agreement between the two users. It also holds information that represents a mentorship agreement between both the mentor and mentee, containing a description of the relation, end date and indication of who assumes the role of mentor and mentee.
 
-* **Task:** A task is an assignment that both the mentor and the mentee can create related to a Mentorship Relation. This tasks can be completed, and only then they become achievements of the relation.
+* **Task:** A task is an assignment related to a Mentorship Relation. Both the mentor and the mentee can create a Task. These tasks can be completed, and only then they become Achievements of the relation.
