@@ -271,3 +271,51 @@ No
 In time
 
 * **Blog Post for Week 5**
+[Week 5 Blog Post | A tour of Generic programming in Mentorship iOS app](https://medium.com/swlh/a-tour-of-generic-programming-in-the-mentorship-ios-app-7f79b918ca36?source=friends_link&sk=0dd62040a00f284208022a26b08b1254)
+
+### Weekly Status Report for Week 6
+
+* **What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended 3:1
+2. Attended Weekly Team meeting
+3. Attended 1:1 with Anna
+4. Completed Relation screen UI [Merged]
+5. Completed Relation screen backend consumption [Merged]
+6. Completed relation request actions PR [Submitted]
+7. Completed PR for unit testing of login and signup [Submitted]
+8. Completed PR for unit testing of profile view model [Submitted]
+9. Scrum checkins
+10. Updated wiki with week 6 report
+11. Updated wiki with documentation
+
+* **What issues or roadblocks have you encountered this week?**
+
+Forum Implementation blocker
+
+* **Have they been resolved, and if so, how?**
+
+Yes. Forum has been shifted in nice-to-have, timeline modified and focus shifted to other features.
+
+* **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No. 
+
+* **Is further assistance necessary to resolve existing issues?**
+
+No.
+
+* **What do you plan to accomplish next week?**
+
+1. Attend 3:1
+2. Attend Weekly Team meeting
+3. Attend 1:1 with Anna
+4. Work on task comments (backend + app)
+5. Publish and share weekly blog for week 7.
+6. Updated wiki with week 7 report.
+
+* **How does your progress compare to your project schedule?**
+
+In time
+
+* **Blog Post for Week 6**
