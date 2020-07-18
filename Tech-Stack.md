@@ -3,7 +3,7 @@ The Mentorship iOS app has been built natively in Swift using SwiftUI.
 #### Summary:
 * Language: [Swift](https://swift.org)
 * UI Framework: [SwiftUI](https://developer.apple.com/documentation/swiftui)
-* Architecture: Model View ViewModel ([MVVM](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/enterprise-application-patterns/mvvm))
+* Architecture: [MVVM](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/enterprise-application-patterns/mvvm)
 
 ### Swift
 Swift is the standard programming language for development on Apple platforms.
