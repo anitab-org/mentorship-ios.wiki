@@ -9,7 +9,7 @@
 * [App Architecture](https://docs.google.com/document/d/1HeHzirIhYEBbdWDYKDsElrgSD5U2SjWfmx1ozhuM9T4/edit)
 * [Main Concepts](https://github.com/anitab-org/mentorship-ios/wiki/Main-Base-Concepts)
 * App Features
- * [Registration](https://github.com/anitab-org/mentorship-ios/wiki/Registration)
+  * [Registration](https://github.com/anitab-org/mentorship-ios/wiki/Registration)
 
 **GSoC Students**
 * [2020 - Yugantar](https://github.com/anitab-org/mentorship-ios/wiki/GSoC-2020-Yugantar)
