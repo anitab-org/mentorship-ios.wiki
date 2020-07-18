@@ -10,6 +10,7 @@
 * [Main Concepts](https://github.com/anitab-org/mentorship-ios/wiki/Main-Base-Concepts)
 * **App Features**
   * [Registration](https://github.com/anitab-org/mentorship-ios/wiki/Registration)
+  * [Profile](https://github.com/anitab-org/mentorship-ios/wiki/Profile)
 
 **GSoC Students**
 * [2020 - Yugantar](https://github.com/anitab-org/mentorship-ios/wiki/GSoC-2020-Yugantar)
