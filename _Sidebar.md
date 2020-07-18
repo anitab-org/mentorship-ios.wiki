@@ -8,7 +8,7 @@
 * [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit)
 * [App Architecture](https://docs.google.com/document/d/1HeHzirIhYEBbdWDYKDsElrgSD5U2SjWfmx1ozhuM9T4/edit)
 * [Main Concepts](https://github.com/anitab-org/mentorship-ios/wiki/Main-Base-Concepts)
-* App Features
+* **App Features**
   * [Registration](https://github.com/anitab-org/mentorship-ios/wiki/Registration)
 
 **GSoC Students**
