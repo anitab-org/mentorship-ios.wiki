@@ -5,3 +5,5 @@ The login screen features text fields to input 'Username' and 'Password' for aut
 
 #### 2. Sign-up
 The sign-up screen features text-fields to input required details such as username, password, confirm password, etc along with a picker to select the role (mentee, mentor, both). It also contains the terms and conditions and a toggle to accept them.
+
+![Registration Flow](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/reg.001.jpeg)
