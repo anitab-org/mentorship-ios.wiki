@@ -12,6 +12,7 @@
   * [Registration](https://github.com/anitab-org/mentorship-ios/wiki/Registration)
   * [Profile](https://github.com/anitab-org/mentorship-ios/wiki/Profile)
   * [Members](https://github.com/anitab-org/mentorship-ios/wiki/Members)
+  * [Settings](https://github.com/anitab-org/mentorship-ios/wiki/Settings)
 
 **GSoC Students**
 * [2020 - Yugantar](https://github.com/anitab-org/mentorship-ios/wiki/GSoC-2020-Yugantar)
