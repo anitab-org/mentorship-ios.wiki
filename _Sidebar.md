@@ -10,7 +10,7 @@
 * [Main Concepts](https://github.com/anitab-org/mentorship-ios/wiki/Main-Base-Concepts)
 * **App Features**
   * [Registration](https://github.com/anitab-org/mentorship-ios/wiki/Registration)
-  * [Home (Dashboard)](https://github.com/anitab-org/mentorship-ios/wiki/Home-(Dashboard))
+  * [Home](https://github.com/anitab-org/mentorship-ios/wiki/Home-(Dashboard))
   * [Profile](https://github.com/anitab-org/mentorship-ios/wiki/Profile)
   * [Members](https://github.com/anitab-org/mentorship-ios/wiki/Members)
   * [Settings](https://github.com/anitab-org/mentorship-ios/wiki/Settings)
