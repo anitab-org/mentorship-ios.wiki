@@ -1,6 +1,6 @@
 The Settings screen consists of five settings as of now. These settings have been divided into two sections.
 
-### Section 1 Settings
+### Section 1 (About, Feedback, Change Password)
 These settings are non-destructive settings (eg. unlike delete user) and use navigation to take the user to a new screen for them.
 
 #### 1. About
@@ -12,7 +12,7 @@ The Feedback form hasn't been implemented as of now, due to unavailability of an
 #### 3. Change Password
 The Change Password screen allows the user to change their Login password for the Mentorship System (and hence the app). It takes the current password, new password, and confirm new password as inputs.
 
-### Section 2 Settings
+### Section 2 (Logout, Delete)
 These are destructive settings (with varying degrees) and are action based. Their implementation includes showing of an confirmation alert and then performing the action. Also, these settings are highlighted in red color.
 
 #### 1. Logout
