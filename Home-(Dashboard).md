@@ -10,8 +10,8 @@ The relation details list view is accessible from the Home screen and uses navig
 
 Additionally, the 'Pending' and 'Accepted' relation lists also features actions including Accept, Reject, Delete, Cancel (Withdraw) and expressed using buttons.
 
-* Pending + Sent : can be Deleted
-* Pending + Received : can be Accepted or Rejected
-* Accepted : can be Cancelled (Withdrawn; naming changed to account for cancel button in confirmation alert).
+* **Pending + Sent:** can be Deleted
+* **Pending + Received:** can be Accepted or Rejected
+* **Accepted:** can be Cancelled (Withdrawn; naming changed to account for cancel button in confirmation alert).
 
 ![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/home.001.jpeg)
