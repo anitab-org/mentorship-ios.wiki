@@ -8,4 +8,4 @@ The task comments screen automatically fetches the required comments and present
 #### 2. Post a new task comment
 The screen features an intuitive text field at the bottom to allow the user to post a new taks comment (with an interface in-line with the standard messaging applications). After the operation completes, the task comments are automatically and intelligently refreshed only when required (i.e. for a successful operation). 
 
-![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/TaskComments.png)
+![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/taskComments.001.jpeg)
