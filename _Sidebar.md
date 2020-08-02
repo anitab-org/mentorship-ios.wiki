@@ -13,6 +13,7 @@
   * [Home](https://github.com/anitab-org/mentorship-ios/wiki/Home-(Dashboard))
   * [Profile](https://github.com/anitab-org/mentorship-ios/wiki/Profile)
   * [Relation](https://github.com/anitab-org/mentorship-ios/wiki/Relation)
+  * [Task Comments](https://github.com/anitab-org/mentorship-ios/wiki/Task-Comments)
   * [Members](https://github.com/anitab-org/mentorship-ios/wiki/Members)
   * [Settings](https://github.com/anitab-org/mentorship-ios/wiki/Settings)
 
