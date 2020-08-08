@@ -9,3 +9,6 @@ The task comments screen automatically fetches the required comments and present
 The screen features an intuitive text field at the bottom to allow the user to post a new taks comment (with an interface in-line with the standard messaging applications). After the operation completes, the task comments are automatically and intelligently refreshed only when required (i.e. for a successful operation). 
 
 ![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/taskComments.001.jpeg)
+
+### Report Violations
+A task comment can be reported by a user if they feel it violates the Code of Conduct of the organization. In the task comments screen, the user can use haptic touch on a comment to bring up the menu with the option to Report The Comment. A confirmation alert is shown to the user, after which the backend service is used to report the comment. Currently, a violation is reported by sending en email to the admins with the details of the user who's reporting, the task comment being reported, and the commenter. 
