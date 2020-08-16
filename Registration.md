@@ -7,3 +7,8 @@ The login screen features text fields to input 'Username' and 'Password' for aut
 The sign-up screen features text-fields to input required details such as username, password, confirm password, etc along with a picker to select the role (mentee, mentor, both). It also contains the terms and conditions and a toggle to accept them.
 
 ![Registration Flow](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/reg.001.jpeg)
+
+### Social Sign-In
+The Mentorship iOS app also features two social sign-in options to allow users to conveniently sign-in or sign-up to the app using their Google or Apple id. 
+
+The social sign-in buttons are available on the login screen. When a user taps on one of these, the respective provider is called to show its sign-in flow UI which the user interacts with.
