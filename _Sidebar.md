@@ -1,7 +1,7 @@
 * [Home](https://github.com/anitab-org/mentorship-ios/wiki)
-* Contribute to the project
+* Contribute To The Project
   * [Configuring Remotes](https://github.com/anitab-org/mentorship-ios/blob/develop/Docs/Configuring%20Remotes.md)
-  * [Contributing and developing](https://github.com/anitab-org/mentorship-ios/blob/develop/Docs/Contributing%20and%20Developing.md)
+  * [Contributing and Developing](https://github.com/anitab-org/mentorship-ios/blob/develop/Docs/Contributing%20and%20Developing.md)
 
 **Documentation**
 
