@@ -4,6 +4,10 @@ The Mentorship iOS app follows Apple's [Human Interface Guidelines for iOS](http
 
 In addition, the Mentorship iOS app supports powerful system features such as Dark Mode, Localization, and Accessibility.
 
+The [Mentorship iOS Design Considerations](https://docs.google.com/document/d/1A9Kbdot970xTHBmmMv-q78VrANX3Clv4ZgTN0wQCc5A/edit?usp=sharing) document can be referred to get a deeper insight into the initial design decisions taken during GSoC20.
+
+The [Mentorship iOS Design Guide](https://docs.google.com/document/d/11VexCzqbwuNs9-V9SO0_NlGH3nhX8S3XaXxJNOVgebY/edit?usp=sharing) features early discussions made for points ranging from fonts and margins, and mocks of various different prototypes.
+
 ### Custom Styles
 1. Big Bold Button - This is a custom button style that features a rounded button with the standard app colour background and the primary (semantic iOS colour) colour for their text.
 
