@@ -14,3 +14,8 @@ The [Mentorship iOS Design Guide](https://docs.google.com/document/d/11VexCzqbwu
 2. Round Filled Text Field - This is a custom text field style that features a larger size than default for greater usability. This style also features a secondary (semantic iOS colour) background and automatically adapts for light and dark background.
 
 ![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/customStyles.001.jpeg)
+
+### Dark Mode
+Built in SwiftUI, the Mentorship iOS app features system-synced app-wide dark mode. The mocks for the light and dark mode of Home screen and Profile screen are given below-
+![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/Home-light-dark.jpeg)
+![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/Profile-light-dark.jpeg)
