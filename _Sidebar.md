@@ -1,4 +1,7 @@
 * [Home](https://github.com/anitab-org/mentorship-ios/wiki)
+* Contribute to the project
+  * [Configuring Remotes](https://github.com/anitab-org/mentorship-ios/blob/develop/Docs/Configuring%20Remotes.md)
+  * [Contributing and developing](https://github.com/anitab-org/mentorship-ios/blob/develop/Docs/Contributing%20and%20Developing.md)
 
 **Documentation**
 
@@ -8,7 +11,7 @@
 * [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit)
 * [App Architecture](https://docs.google.com/document/d/1HeHzirIhYEBbdWDYKDsElrgSD5U2SjWfmx1ozhuM9T4/edit)
 * [Main Concepts](https://github.com/anitab-org/mentorship-ios/wiki/Main-Base-Concepts)
-* **App Features**
+* App Features
   * [Registration](https://github.com/anitab-org/mentorship-ios/wiki/Registration)
   * [Home](https://github.com/anitab-org/mentorship-ios/wiki/Home-(Dashboard))
   * [Profile](https://github.com/anitab-org/mentorship-ios/wiki/Profile)
