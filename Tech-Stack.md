@@ -16,5 +16,14 @@ SwiftUI is a new framework for UI development launched by Apple at WWDC19. Swift
 "SwiftUI is an innovative, exceptionally simple way to build user interfaces across all Apple platforms with the power of Swift. Build user interfaces for any Apple device using just one set of tools and APIs. With a declarative Swift syntax that’s easy to read and natural to write, SwiftUI works seamlessly with new Xcode design tools to keep your code and design perfectly in sync. Automatic support for Dynamic Type, Dark Mode, localization, and accessibility means your first line of SwiftUI code is already the most powerful UI code you’ve ever written." - Apple Developer
 
 ### Model View ViewModel (MVVM) Architecture
-MVVM ensures the separation of view from the model and add a view model in between which communicates with both - the View and the Model. This separation allows for enhanced development and also testability of different components of the app. The MVVM architecture is used in the mentorship iOS app since it fits nicely with the SwiftUI framework.  SwiftUI's support and rather extensive use of data bindings, along with the usage of subscriber-publisher pattern using the Combine framework made MVVM a good choice. 
+The MVVM architecture consists of three parts - Model, View, and ViewModel.
 
+The ‘Model’ encapsulates the data required by the app. The Mentorship iOS app has several different data models suited for their purpose, example: LoginModel, MembersModel, ProfileModel, etc.
+
+The ‘ViewModel’ is derived from the main model and is a model tailored for the View. The ViewModel is responsible for providing all the necessary data required by the View to present the user interface through data bindings.
+
+The ‘View’ is responsible for presenting the user interface using the data from the ViewModel.  
+
+MVVM ensures the separation of view from the model and add a view model in between which communicates with both - the View and the Model. This separation allows for enhanced development and also testability of different components of the app. The MVVM architecture is used in the mentorship iOS app since it fits nicely with the SwiftUI framework. SwiftUI's support and rather extensive use of data bindings, along with the usage of subscriber-publisher pattern using the Combine framework made MVVM a good choice.
+
+The Mentorship iOS app features ‘Repository’ pattern, where data coming from different sources are mapped to a single data model. For example: the app may get its data from multiple sources including local DB and server-side APIs. The Repository pattern is used to convert(map) both of these data models (db, api) to our data model. This enhances modularity in the app and provides greater separation of the other elements from the model. For instance, it won’t matter whether the Model gets its data from db or api, the ViewModel and the View will remain unaffected since they are mapped to a single data model.
