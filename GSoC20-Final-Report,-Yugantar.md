@@ -2,8 +2,10 @@ Hi! My name is Yugantar and I was a GSoC20 Student with AnitaB.org during which 
 
 The Mentorship iOS app is the iOS client for the Mentorship System. The Mentorship System is an application that matches women in tech to mentor each other, on career development, through 1:1 relations during a certain period of time.
 
-## Work and Pull Requests
+Repositories worked on: [Mentorship iOS](https://github.com/anitab-org/mentorship-ios) (Main), [Mentorship Backend](https://github.com/anitab-org/mentorship-backend)  
+Scrum check-ins: [Daily Scrum check-ins](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Yugantar.20-.20GSoC20.20Student)
 
+## Work and Pull Requests
 The development of the all-new Mentorship iOS app in SwiftUI has happened in three phases-  
 Phase 1:  Parity with the Mentorship Android app  
 Phase 2:  Development of the project architecture, new features, and extensive testing  
@@ -73,3 +75,23 @@ In total, I've published 13 blog posts as part of my GSoC work, 1 in community b
 11. [Implement Sign-In with Google in a SwiftUI App](https://medium.com/dev-genius/implement-sign-in-with-google-in-a-swiftui-app-4870fae8d42c?source=friends_link&sk=6992642b4636ba6d8c6509335512ecff)
 12. [Implement Sign in with Apple in a SwiftUI App](https://medium.com/swlh/implement-sign-in-with-apple-in-a-swiftui-app-85a77df892f8?source=friends_link&sk=4140ef1f4a842d44271cbbdb586e853e)
 13. [Configuring Travis CI for Xcode projects](https://medium.com/dev-genius/configuring-travis-ci-for-xcode-projects-6a87d4375827?source=friends_link&sk=e2105f542d4a1ad4b2acc4790fdc35fe)
+
+## Challenges
+* Effective communication in a remote environment
+* Balance between scalability and the current needs of the project
+* Lots of new technologies (SwiftUI, Combine, XCTest, Flask, MVVM); lots of research and learning
+* Complete clarity about the exact specifications of some features
+
+## Takeaways
+* SwiftUI + Combine
+* MVVM and Separation of Concerns
+* Testing
+* Documentation
+* Backend and Flask (Python)
+* Effective communication
+* True meaning of Mentorship
+* Flexibility
+
+## Overall Experience
+My overall experience in one phrase would be - huge learning experience!
+Not only have I learned a lot of new technologies during this GSoC (SwiftUI, Combine, MVVM, Repository pattern, Backend, Flask, Python, Keychain, Localization, etc), but I've also learned a lot about how organizations function (especially an open-source org), how the community moves forward, how we can maintain security in an open-source project, and a lot more!
