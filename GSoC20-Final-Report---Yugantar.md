@@ -15,22 +15,22 @@ _Parity with the Mentorship Android app_
 The Mentorship iOS is an all-new app that has been inspired from the Mentorship android app. Our aim for the first phase was to achieve parity with the android app and have all the features in-place.
 
 #### Important Pull Requests
-1. [Login and Sign-Up UI](https://github.com/anitab-org/mentorship-ios/pull/35)
-2. [Login and Sign-Up Backend API Integration](https://github.com/anitab-org/mentorship-ios/pull/36)
-3. [Members List UI + Backend API Integration](https://github.com/anitab-org/mentorship-ios/pull/39)
+1. [Login and Sign-Up [UI]](https://github.com/anitab-org/mentorship-ios/pull/35)
+2. [Login and Sign-Up [Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/36)
+3. [Members List [UI + Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/39)
 4. [Establish proper app flow, fix Travis fail, and remove garbage files](https://github.com/anitab-org/mentorship-ios/pull/42)
-5. [Member Detail UI](https://github.com/anitab-org/mentorship-ios/pull/51)
-6. [Send Request Backend Endpoint Consumption](https://github.com/anitab-org/mentorship-ios/pull/58)
-7. [Home Screen UI](https://github.com/anitab-org/mentorship-ios/pull/61)
-8. [Home Screen Backend Endpoint Consumption](https://github.com/anitab-org/mentorship-ios/pull/66)
-9. [User Profile and Editor UI](https://github.com/anitab-org/mentorship-ios/pull/70)
-10. [Update Profile Backend Endpoint Consumption](https://github.com/anitab-org/mentorship-ios/pull/71)
-11. [Settings Screen UI](https://github.com/anitab-org/mentorship-ios/pull/73)
-12. [Settings About Screen](https://github.com/anitab-org/mentorship-ios/pull/77)
+5. [Member Detail [UI]](https://github.com/anitab-org/mentorship-ios/pull/51)
+6. [Send Request [Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/58)
+7. [Home Screen [UI]](https://github.com/anitab-org/mentorship-ios/pull/61)
+8. [Home Screen [Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/66)
+9. [User Profile and Editor [UI]](https://github.com/anitab-org/mentorship-ios/pull/70)
+10. [Update Profile [Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/71)
+11. [Settings Screen [UI]](https://github.com/anitab-org/mentorship-ios/pull/73)
+12. [Settings About Screen [UI + Web]](https://github.com/anitab-org/mentorship-ios/pull/77)
 13. [Complete Settings Implementation and Backend Integration](https://github.com/anitab-org/mentorship-ios/pull/78)
-14. [Relation Screen UI](https://github.com/anitab-org/mentorship-ios/pull/81)
-15. [Relation screen backend endpoint consumption](https://github.com/anitab-org/mentorship-ios/pull/83)
-16. [Relation request actions to accept, reject, cancel, and delete request](https://github.com/anitab-org/mentorship-ios/pull/85)
+14. [Relation Screen [UI]](https://github.com/anitab-org/mentorship-ios/pull/81)
+15. [Relation screen [Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/83)
+16. [Relation request actions to accept, reject, cancel, and delete request [UI + Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/85)
 
 ### Phase 2 Work
 _Development of the project architecture, new features, and extensive testing_
@@ -40,8 +40,8 @@ After achieving parity with the Mentorship android app in the phase 1, our focus
 #### Important Pull Requests
 1. [Network Layer Refactoring (with Repository pattern)](https://github.com/anitab-org/mentorship-ios/pull/102)
 2. [Comprehensive automated testing (unit + integration)](https://github.com/anitab-org/mentorship-ios/pull/105)
-3. [Task Comments (UI + Backend)](https://github.com/anitab-org/mentorship-ios/pull/106)
-4. [Pagination in Members List (Infinite Scrolling)](https://github.com/anitab-org/mentorship-ios/pull/92)
+3. [Task Comments [UI + Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/106)
+4. [Pagination in Members List (Infinite Scrolling) [UI + Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/92)
 
 ### Phase 3 Work
 _New features (backend + iOS), bug fixes, and polishing_
