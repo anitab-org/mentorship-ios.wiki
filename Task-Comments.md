@@ -11,4 +11,6 @@ The screen features an intuitive text field at the bottom to allow the user to p
 ![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/taskComments.001.jpeg)
 
 ### Report Violations
-A task comment can be reported by a user if they feel it violates the Code of Conduct of the organization. In the task comments screen, the user can use haptic touch on a comment to bring up the menu with the option to Report The Comment. A confirmation alert is shown to the user, after which the backend service is used to report the comment. Currently, a violation is reported by sending en email to the admins with the details of the user who's reporting, the task comment being reported, and the commenter. 
+A task comment can be reported by a user if they feel it violates the Code of Conduct of the organization. In the task comments screen, the user can use haptic touch/ellipses button on a comment to bring up the menu with the option to Report The Comment. A confirmation alert is shown to the user, after which the backend service is used to report the comment. Currently, a violation is reported by sending en email to the admins with the details of the user who's reporting, the task comment being reported, and the commenter. The backend return a success/failure response which is used by the app to notify the user through an alert.
+ 
+![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/report-violation-diagram.jpeg)
