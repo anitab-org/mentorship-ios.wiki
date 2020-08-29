@@ -9,6 +9,10 @@ The sign-up screen features text-fields to input required details such as userna
 ![Registration Flow](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/reg.001.jpeg)
 
 ### Social Sign-In
-The Mentorship iOS app also features two social sign-in options to allow users to conveniently sign-in or sign-up to the app using their Google or Apple id. 
+The Mentorship iOS app also features two social sign-in options to allow users to conveniently sign-in or sign-up to the app using their Google or Apple account.
 
-The social sign-in buttons are available on the login screen. When a user taps on one of these, the respective provider is called to show its sign-in flow UI which the user interacts with.
+The social sign-in buttons are available on the login screen. When a user taps on one of these, the respective provider is called to show its sign-in flow UI which the user interacts with. After the user signs-in on one of the social sign-in provider, the app receives the user's data (name, email, and user_token) from the provider. This data is used as payload and an API cal is made to our backend. 
+
+Now, the backend handles the authentication process and returns the response. For a successful sign-in, the Mentorship Backend returns the access tokens for the user, else in the case of an error/failure an appropriate error message is returned. The app uses this response and either signs-in the user (for success), or shows the error message (for fail).
+
+![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/social-sign-in-diagram.jpeg)
