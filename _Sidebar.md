@@ -23,4 +23,4 @@
 **GSoC Students**
 * [2020 - Yugantar](https://github.com/anitab-org/mentorship-ios/wiki/GSoC-2020-Yugantar)
 * GSoC All Final Reports
-  * [GSoC20 - Yugantar](https://github.com/anitab-org/mentorship-ios/wiki/GSoC20-Final-Report---Yugantar)
+  * [GSoC20 - Yugantar](https://github.com/anitab-org/mentorship-ios/wiki/GSoC20-Final-Report,-Yugantar)
