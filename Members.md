@@ -10,3 +10,10 @@ This screen shows the complete details about a particular member. This screen sh
 This modal screen allows the user to send a relation request to the selected member. It features controls for the user to select their role (mentor/mentee), end date, and add notes in the request.
 
 ![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/member.001.jpeg)
+
+### Members Search
+The members screen features search functionality using the native search bar used in conjunction with the navigation view. This has been achieved by wrapping the UINavigationController using UIViewControllerRepresentable, for greater understanding of technical approach, visit [here](https://medium.com/@yugantarjain/implement-native-search-bar-in-swiftui-664a6b944538?source=friends_link&sk=02c786d35cb6e9e7654eec762241ceb6).
+
+The search feature (filtering of users) is supported by the backend, and the frontend supports advanced UX features including automatic hide/show on scroll, navigation bar replacement while search, reloading of original data when cancel button is pressed, etc.
+
+![](https://i.stack.imgur.com/GfZqJ.gif)
