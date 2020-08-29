@@ -8,6 +8,13 @@ The [Mentorship iOS Design Considerations](https://docs.google.com/document/d/1A
 
 The [Mentorship iOS Design Guide](https://docs.google.com/document/d/11VexCzqbwuNs9-V9SO0_NlGH3nhX8S3XaXxJNOVgebY/edit?usp=sharing) features early discussions made for points ranging from fonts and margins, and mocks of various different prototypes.
 
+### Design Constants
+In the Mentorship iOS project, all the design properties including constants for padding, spacing, width, height, opacity, corner radius, colors, etc have been stored in the `DesignConstants.swift` file under the Constants group. 
+
+This has been done for better isolation, a much neater codebase, and incredible modularity. This has significantly helped in keeping a consistent UI design and has also led to much easier debugging and development throughout the project.
+
+The Constants group also features other Swift files for different types of constants. One of them is `ImageNameConstants.swift`, which stores the image name values for all the images used in the app along with SF Symbols.
+
 ### Custom Styles
 1. Big Bold Button - This is a custom button style that features a rounded button with the standard app colour background and the primary (semantic iOS colour) colour for their text.
 
