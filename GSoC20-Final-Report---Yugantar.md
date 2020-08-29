@@ -2,7 +2,7 @@ Hi! My name is Yugantar and I was a GSoC20 Student with AnitaB.org during which 
 
 The Mentorship iOS app is the iOS client for the Mentorship System. The Mentorship System is an application that matches women in tech to mentor each other, on career development, through 1:1 relations during a certain period of time.
 
-***
+# Work and Pull Requests
 
 The development of the all-new Mentorship iOS app in SwiftUI has happened in three phases-  
 Phase 1:  Parity with the Mentorship Android app  
@@ -49,9 +49,27 @@ _New features (backend + iOS), bug fixes, and polishing_
 In the last phase, I worked on implementing additional features that would improve the user experience of the app including members search, report violations, and social sign-in. Work on the backend repository has also been done to create new APIs for report violations and social sign-in. Finally, additional polishing and bug fixes have been done.
 
 #### Important Pull Requests
-1. [Members Search](https://github.com/anitab-org/mentorship-ios/pull/107)
+1. [Members Search [UI + Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/107)
 2. [Report Violations (Backend)](https://github.com/anitab-org/mentorship-backend/pull/712)
-3. [Report Violations (App)](https://github.com/anitab-org/mentorship-ios/pull/111)
+3. [Report Violations (App) [UI + Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/111)
 4. [Social Sign-in (Backend)](https://github.com/anitab-org/mentorship-backend/pull/719/)
-5. [Social Sign-in (App)](https://github.com/anitab-org/mentorship-ios/pull/112)
+5. [Social Sign-in (App) [UI + Apple/Google API + Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/112)
 6. [Fixed failing home service test](https://github.com/anitab-org/mentorship-ios/pull/118)
+
+# Blog Posts
+Throughout the GSoC coding period, I've published weekly blog posts on the progress of the project and the technologies used in it. 
+In total, I've published 13 blog posts as part of my GSoC work, 1 in community bonding period and 12 in coding period. The blog posts are listed as follows-
+
+1. [My journey of getting into GSoC’20](https://medium.com/anitab-org-open-source/my-journey-of-getting-into-gsoc20-53be2c65d79a?source=friends_link&sk=e106985e07487031272025fed91e33be)
+2. [My first week of GSoC coding period](https://medium.com/anitab-org-open-source/my-first-week-of-gsoc-coding-period-21d4b219ef83?source=friends_link&sk=1b6df0f9c4101c94ebf1f30a391da102)
+3. [Working with AnitaB.org as a GSoC student](https://medium.com/anitab-org-open-source/my-second-week-of-coding-in-gsoc20-8e7af10f0db2?source=friends_link&sk=6f603a35676fe05ec536a4c64a8ba603)
+4. [My third week of coding in GSoC’20 and the power of the Combine framework](https://medium.com/dev-genius/my-third-week-of-coding-in-gsoc20-ee789109307f?source=friends_link&sk=ff0319cdcfbd4f707c75ef8481b02a1d)
+5. [Dub Dub week in GSoC](https://medium.com/dev-genius/dub-dub-week-in-gsoc-9415c67a684d?source=friends_link&sk=b6c9432387c23603ecd55aa122dcf8b3)
+6. [A Tour of Generic Programming in the Mentorship iOS App](https://medium.com/swlh/a-tour-of-generic-programming-in-the-mentorship-ios-app-7f79b918ca36?source=friends_link&sk=0dd62040a00f284208022a26b08b1254)
+7. [Two tips I got from Apple engineers to avoid Memory Leaks and increase efficiency in SwiftUI](https://medium.com/dev-genius/two-tips-i-got-from-apple-engineers-to-avoid-memory-leaks-and-increase-efficiency-in-swiftui-72be71c652f3?source=friends_link&sk=d63e4279235a885949257e47d7765b65)
+8. [Easy Pagination in SwiftUI](https://medium.com/swlh/easy-pagination-in-swiftui-da9e1fe3e25e?source=friends_link&sk=6537e53e4c9f6b0f461b63f6084b201f)
+9. [Unit Test Networking Code in Swift Without Making Loads of Mock Classes](https://medium.com/dev-genius/unit-test-networking-code-in-swift-without-making-loads-of-mock-classes-74489d0b12a8?source=friends_link&sk=36fd70fe63fa9bd108f60d3efd28d546)
+10. [Implement native Search Bar in SwiftUI](https://medium.com/@yugantarjain/implement-native-search-bar-in-swiftui-664a6b944538?source=friends_link&sk=02c786d35cb6e9e7654eec762241ceb6)
+11. [Implement Sign-In with Google in a SwiftUI App](https://medium.com/dev-genius/implement-sign-in-with-google-in-a-swiftui-app-4870fae8d42c?source=friends_link&sk=6992642b4636ba6d8c6509335512ecff)
+12. [Implement Sign in with Apple in a SwiftUI App](https://medium.com/swlh/implement-sign-in-with-apple-in-a-swiftui-app-85a77df892f8?source=friends_link&sk=4140ef1f4a842d44271cbbdb586e853e)
+13. [Configuring Travis CI for Xcode projects](https://medium.com/dev-genius/configuring-travis-ci-for-xcode-projects-6a87d4375827?source=friends_link&sk=e2105f542d4a1ad4b2acc4790fdc35fe)
