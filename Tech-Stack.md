@@ -26,4 +26,6 @@ The ‘View’ is responsible for presenting the user interface using the data f
 
 MVVM ensures the separation of view from the model and add a view model in between which communicates with both - the View and the Model. This separation allows for enhanced development and also testability of different components of the app. The MVVM architecture is used in the mentorship iOS app since it fits nicely with the SwiftUI framework. SwiftUI's support and rather extensive use of data bindings, along with the usage of subscriber-publisher pattern using the Combine framework made MVVM a good choice.
 
+### Repository Pattern
 The Mentorship iOS app features ‘Repository’ pattern, where data coming from different sources are mapped to a single data model. For example: the app may get its data from multiple sources including local DB and server-side APIs. The Repository pattern is used to convert(map) both of these data models (db, api) to our data model. This enhances modularity in the app and provides greater separation of the other elements from the model. For instance, it won’t matter whether the Model gets its data from db or api, the ViewModel and the View will remain unaffected since they are mapped to a single data model.
+![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/mvvm-repository.001.jpeg.001.jpeg)
