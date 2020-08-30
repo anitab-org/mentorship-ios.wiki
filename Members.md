@@ -16,4 +16,4 @@ The members screen features search functionality using the native search bar use
 
 The search feature (filtering of users) is supported by the backend, and the frontend supports advanced UX features including automatic hide/show on scroll, navigation bar replacement while search, reloading of original data when cancel button is pressed, etc.
 
-![](https://i.stack.imgur.com/GfZqJ.gif)
+![](https://github.com/anitab-org/mentorship-ios/blob/yugantarjain-patch-1/Screenshots/members-search.gif)
