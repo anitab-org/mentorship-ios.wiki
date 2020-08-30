@@ -1,11 +1,22 @@
 Hi! My name is Yugantar and I was a GSoC20 Student with AnitaB.org during which I've built the all-new Mentorship iOS app using SwiftUI from scratch.
 
-The Mentorship iOS app is the iOS client for the Mentorship System. The Mentorship System is an application that matches women in tech to mentor each other, on career development, through 1:1 relations during a certain period of time.
+The Mentorship iOS app is the iOS client for the Mentorship System, which is an application that matches women in technology to mentor each other, on career development, through 1:1 relations during a certain period of time.
 
 #### [Final Demo](https://youtu.be/6kpjsukMWX0)
 
-Repositories worked on: [Mentorship iOS](https://github.com/anitab-org/mentorship-ios) (Main), [Mentorship Backend](https://github.com/anitab-org/mentorship-backend)  
-Scrum check-ins: [Daily Scrum check-ins](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Yugantar.20-.20GSoC20.20Student)
+#### Mentorship iOS Team
+* [Anna](https://github.com/annabauza) - Project Manager
+* [Ginny](https://github.com/sunjunkie) - Mentor
+* [Vatsal](https://github.com/vatsalkul) - Mentor
+* [Akanksha](https://github.com/ApheleiaS) - Mentor
+* [Yugantar](https://github.com/yugantarjain) - Student
+
+#### Repositories Worked On
+* [Mentorship iOS](https://github.com/anitab-org/mentorship-ios) (Main)
+* [Mentorship Backend](https://github.com/anitab-org/mentorship-backend)
+
+#### Scrum Check-ins
+* [Daily Scrum check-ins](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Yugantar.20-.20GSoC20.20Student)
 
 ## Work and Pull Requests
 The development of the all-new Mentorship iOS app in SwiftUI has happened in three phases-  
@@ -88,8 +99,8 @@ In total, I've published 13 blog posts as part of my GSoC work, 1 in community b
 ## Takeaways
 * SwiftUI + Combine
 * MVVM and Separation of Concerns
-* Testing
-* Documentation
+* Automated Testing (Unit + Integration)
+* Project Documentation
 * Backend and Flask (Python)
 * Effective communication
 * True meaning of Mentorship
@@ -97,4 +108,4 @@ In total, I've published 13 blog posts as part of my GSoC work, 1 in community b
 
 ## Overall Experience
 My overall experience in one phrase would be - huge learning experience!
-Not only have I learned a lot of new technologies during this GSoC (SwiftUI, Combine, MVVM, Repository pattern, Backend, Flask, Python, Keychain, Localization, etc), but I've also learned a lot about how organizations function (especially an open-source org), how the community moves forward, how we can maintain security in an open-source project, and a lot more!
+Not only have I learned a lot of new technologies during this GSoC (SwiftUI, Combine, MVVM, Repository pattern, Backend, Flask, Python, Keychain, Localization, etc), but I've also learned a lot about how organizations function (especially an open-source organization), how the admins and mentors function, how the community moves forward, how we can maintain security in an open-source project, and a lot more!
