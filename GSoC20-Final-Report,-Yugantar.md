@@ -2,6 +2,8 @@ Hi! My name is Yugantar and I was a GSoC20 Student with AnitaB.org during which 
 
 The Mentorship iOS app is the iOS client for the Mentorship System. The Mentorship System is an application that matches women in tech to mentor each other, on career development, through 1:1 relations during a certain period of time.
 
+#### [Final Demo](https://youtu.be/6kpjsukMWX0)
+
 Repositories worked on: [Mentorship iOS](https://github.com/anitab-org/mentorship-ios) (Main), [Mentorship Backend](https://github.com/anitab-org/mentorship-backend)  
 Scrum check-ins: [Daily Scrum check-ins](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Yugantar.20-.20GSoC20.20Student)
 
@@ -57,6 +59,7 @@ In the last phase, I worked on implementing additional features that would impro
 4. [Social Sign-in (Backend)](https://github.com/anitab-org/mentorship-backend/pull/719/)
 5. [Social Sign-in (App) [UI + Apple/Google API + Backend Consumption]](https://github.com/anitab-org/mentorship-ios/pull/112)
 6. [Fixed failing home service test](https://github.com/anitab-org/mentorship-ios/pull/118)
+7. [Robust Service Tests + Travis CI Configuration](https://github.com/anitab-org/mentorship-ios/pull/120)
 
 ## Blog Posts
 Throughout the GSoC coding period, I've published weekly blog posts on the progress of the project and the technologies used in it. 
